@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Software Dev Chatbot</title>
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="chat-container">
+        <div class="header">
+          <div class="header-content">
+            <img src="chat.jpeg" alt="Logo" class="logo" />
+            <div class="header-text">
+              <h1 class="title">DevBot</h1>
+              <p class="subtitle">Your Software Development Assistant</p>
+            </div>
+          </div>
+        </div>
+        <div class="chat-log" id="chat-log">
+          <div class="welcome-message">
+            <h3>Welcome!</h3>
+            <p>
+              Ask me anything about software development, programming, or tech!
+            </p>
+          </div>
+        </div>
+        <div class="input-container">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Ask me anything..."
+            autocomplete="off"
+          />
+          <button onclick="sendMessage()" class="send-btn">
+            <span>Send</span>
+            <span class="icon">➤</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
