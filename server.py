@@ -4,7 +4,7 @@ except ModuleNotFoundError as exc:
     raise RuntimeError("Missing dependency: Flask. Install it with 'pip install flask'.") from exc
 
 import os
-from openai_api import OpenAIAPI
+from gemini_api import GeminiAPI
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -26,7 +26,7 @@ def get_chatbot_response():
     user_message = data.get('userMessage')
     
     # Use OpenAI API to generate a response
-    chatbot_response = OpenAIAPI.generate_response(user_message)
+    chatbot_response = GeminiAPI.generate_response(user_message)
     
     # Send the response back to the client
     return jsonify({'chatbotResponse': chatbot_response})

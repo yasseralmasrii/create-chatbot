@@ -220,6 +220,15 @@ body {
   box-shadow: var(--shadow-soft);
 }
 
+.message.chatbot p ul,
+.message.chatbot p ol {
+  margin: 6px 0 6px 20px;
+}
+
+.message.chatbot p li {
+  margin-bottom: 2px;
+}
+
 /* Typing indicator (add class="message chatbot typing" while awaiting a response) */
 .message.typing p {
   display: flex;
